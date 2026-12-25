@@ -224,6 +224,24 @@ fieldset{border:0;margin:0;padding:0;min-width:0}legend{padding:0;margin-bottom:
 .notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 4vw;margin-top:clamp(40px,5vw,80px)}
 .notes h3{font-size:26px;margin-bottom:12px;line-height:.92}.notes p{color:#c4beb1;max-width:40ch}
 
+/* Tidewick: one street, two worlds */
+.soon{display:inline-flex;align-items:center;height:46px;padding:0 20px;border-radius:9px;box-shadow:inset 0 0 0 2px var(--gold);color:var(--gold);font:700 16px/1 Archivo,Arial,sans-serif;font-stretch:88%;letter-spacing:-.03em;text-transform:uppercase;white-space:nowrap}
+#tide{background-color:var(--mint);padding:clamp(80px,9vw,150px) var(--g)}
+.sea{position:relative;overflow:hidden;aspect-ratio:16/9;margin-top:clamp(34px,4vw,64px);border-radius:28px;background:#6b5a48;box-shadow:0 0 0 8px var(--stone),0 0 0 9px rgba(40,60,50,.35),0 40px 70px -24px rgba(20,45,38,.75);touch-action:pan-y}
+.sea img,.sea svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sea path{fill:none;stroke:#fff;stroke-width:3;vector-effect:non-scaling-stroke;opacity:.75}
+.gauge{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,.8fr);gap:20px clamp(24px,5vw,90px);align-items:center;margin-top:34px}
+.gauge p{max-width:44ch;min-height:2.6em}
+.gauge label{display:block;font:700 16px/1 Archivo,Arial,sans-serif;font-stretch:88%;letter-spacing:-.03em;text-transform:uppercase}
+.gauge label span{display:flex;justify-content:space-between;margin-bottom:12px}
+.gauge input{-webkit-appearance:none;appearance:none;display:block;width:100%;height:34px;margin:0;border-radius:17px;cursor:ew-resize;background:linear-gradient(90deg,#dcb878,#5f7f9c 60%,#2d3f6b);box-shadow:inset 0 2px 5px rgba(20,40,34,.55),0 1px 0 rgba(255,255,255,.45)}
+.gauge input::-webkit-slider-thumb{-webkit-appearance:none;width:52px;height:52px;border-radius:15px;background:var(--stone);box-shadow:inset 0 2px 1px #fff,inset 0 -3px 3px rgba(70,55,25,.25),0 8px 16px -5px rgba(20,40,34,.7)}
+.gauge input::-moz-range-thumb{width:52px;height:52px;border:0;border-radius:15px;background:var(--stone);box-shadow:inset 0 2px 1px #fff,inset 0 -3px 3px rgba(70,55,25,.25),0 8px 16px -5px rgba(20,40,34,.7)}
+.made{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,90px);align-items:center;margin-top:clamp(70px,8vw,130px)}
+.made img{width:100%;height:auto}.made h2{font-size:clamp(46px,7vw,120px)}.made p{max-width:46ch;margin-top:22px}
+#tide .notes p{color:inherit}#tide .cr{border-color:rgba(26,32,29,.3);color:#26332d}#tide .cr summary{color:var(--ink)}
+@media(max-width:820px){.sea{aspect-ratio:4/5;border-radius:20px}.gauge,.made{grid-template-columns:minmax(0,1fr)}}
+
 #cloud{padding:clamp(90px,11vw,180px) var(--g)}
 #cloud .hd{padding:0}#cloud .hd p{max-width:42ch}
 .duo{position:relative;display:grid;grid-template-columns:minmax(0,1fr) clamp(70px,13vw,210px) minmax(0,1fr);align-items:center;margin-top:clamp(40px,5vw,80px)}
@@ -311,7 +329,7 @@ fieldset{border:0;margin:0;padding:0;min-width:0}legend{padding:0;margin-bottom:
  <div class="intro"><img loading="lazy" decoding="async" src="media/me.jpg" alt="Illustrated portrait of Aritra"><div><h2 class="rv">Hi, I'm Aritra</h2><p>I'm a B.Tech Computer Science student at Lovely Professional University. I've released two games and built a real-time code editor on Azure, and I'm open to internships and roles in all three fields.</p></div></div>
  <div class="run t emb" data-run aria-hidden="true">Games Cloud Software Games Cloud Software</div>
  <div class="fan">
-  <article class="card" style="--k:#123f36;--f:#ddd6c8" data-c="-1"><div class="turn"><button class="face grain" aria-expanded="false" aria-label="Games: turn the card over"><span class="t">Games</span><img loading="lazy" decoding="async" src="media/print-colossus.webp" alt="Two-ink print of the Sun Colossus"><small>Turn over</small></button><div class="face back grain" inert><span class="t">Games</span><p>Two games released, free on Windows and macOS: an island adventure and a radio horror story.</p><p class="sk">Unity 6, C#, HLSL shaders, Blender</p><a class="b" href="#games">See the games</a></div></div></article>
+  <article class="card" style="--k:#123f36;--f:#ddd6c8" data-c="-1"><div class="turn"><button class="face grain" aria-expanded="false" aria-label="Games: turn the card over"><span class="t">Games</span><img loading="lazy" decoding="async" src="media/print-colossus.webp" alt="Two-ink print of the Sun Colossus"><small>Turn over</small></button><div class="face back grain" inert><span class="t">Games</span><p>Two games released, free on Windows and macOS: an island adventure and a radio horror story. A cozy third one is coming soon.</p><p class="sk">Unity 6, C#, HLSL shaders, Blender</p><a class="b" href="#games">See the games</a></div></div></article>
   <article class="card" style="--k:#8fbdab" data-c="0"><div class="turn"><button class="face grain" aria-expanded="false" aria-label="Cloud: turn the card over"><span class="t">Cloud</span><img loading="lazy" decoding="async" src="media/print-cloud.webp" alt="Two-ink print of a cloud on a server rack"><small>Turn over</small></button><div class="face back grain" inert><span class="t">Cloud</span><p>A serverless backend on Azure that keeps many editors in sync and runs code in its own container.</p><p class="sk">Azure Functions, SignalR, Entra ID, Containers, Docker, AWS</p><a class="b" href="#work">See the cloud work</a></div></div></article>
   <article class="card" style="--k:#e9b44c" data-c="1"><div class="turn"><button class="face grain" aria-expanded="false" aria-label="Software: turn the card over"><span class="t">Software</span><img loading="lazy" decoding="async" src="media/print-code.webp" alt="Two-ink print of an old computer showing code"><small>Turn over</small></button><div class="face back grain" inert><span class="t">Software</span><p>Web apps, tools and tests: a live code editor, and bots that play my own games to check them.</p><p class="sk">TypeScript, React, Node.js, Python, Java, C++, SQL</p><a class="b" href="https://github.com/aritraa-b">See my code</a></div></div></article>
  </div>
@@ -320,8 +338,8 @@ fieldset{border:0;margin:0;padding:0;min-width:0}legend{padding:0;margin-bottom:
 </main>
 
 <main data-page="games" tabindex="-1">
-<header class="shot"><canvas aria-hidden="true"></canvas><h1 class="vh">Two games</h1>
- <div class="in"><p>An island adventure and a radio horror story.</p><p>Both free to play,<br>on Windows and macOS.</p></div></header>
+<header class="shot"><canvas aria-hidden="true"></canvas><h1 class="vh">Three games</h1>
+ <div class="in"><p>An island adventure, a radio horror story and a sea that leaves every day.</p><p>Two are free to play now.<br>The third is coming soon.</p></div></header>
 <section class="film grain" id="relics"><div class="st"><div class="clip"><video data-v="duel" data-poster="media/duel.jpg" muted loop playsinline preload="none"></video></div>
  <div class="tx"><h2 class="rv">Relics of the Lost Island</h2><p>You wash up on a beach. Something under the island is waking up. A third-person action-adventure for Windows and macOS.</p><div class="row"><a class="b gold" href="https://ariitra.itch.io/relics-of-the-lost-island">Play free</a><a class="b" href="https://youtu.be/Nj5H5BsUoIc">Trailer</a><a class="b" href="https://github.com/aritraa-b/relics-of-the-lost-island-portfolio">Code</a></div></div></div></section>
 
@@ -343,9 +361,20 @@ fieldset{border:0;margin:0;padding:0;min-width:0}legend{padding:0;margin-bottom:
  <div class="set grain"><div class="tube"><video muted loop playsinline preload="none"></video><canvas width="192" height="120" aria-hidden="true"></canvas></div>
   <div class="desk"><div aria-live="polite"><span class="t" id="cn">The Listener</span><p id="cd"></p></div>
   <div class="dial"><em>Drag to tune</em><span class="lamp"></span><input type="range" min="0" max="1000" value="100" aria-label="Tune between five creatures"><div class="sc" aria-hidden="true"><i></i></div></div></div></div>
- <div class="notes"><div><h3>Hunted by sound</h3><p>Every footstep, switch, splash and radio hiss has a loudness and a radius. Each creature hears it differently.</p></div><div><h3>Chapters built by code</h3><p>Editor scripts rebuild a whole chapter from a Blender blockout with one menu item.</p></div><div><h3>Played by a machine</h3><p>A scripted player finishes the whole game in a real build: 80 checks in about 8 minutes.</p></div></div> <details class="cr"><summary>Credits for models and assets in these games</summary><div>
+ <div class="notes"><div><h3>Hunted by sound</h3><p>Every footstep, switch, splash and radio hiss has a loudness and a radius. Each creature hears it differently.</p></div><div><h3>Chapters built by code</h3><p>Editor scripts rebuild a whole chapter from a Blender blockout with one menu item.</p></div><div><h3>Played by a machine</h3><p>A scripted player finishes the whole game in a real build: 80 checks in about 8 minutes.</p></div></div></section>
+
+<section class="film grain" id="tidewick" style="background-color:#14171a"><div class="st"><div class="clip"><video data-v="keeper-run" data-poster="media/keeper-run.jpg" muted loop playsinline preload="none"></video></div>
+ <div class="tx"><h2 class="rv">Tidewick</h2><p>You keep a lighthouse whose sea drains away every day. Walk through the drowned village, then sail over its roofs. A cozy open-world adventure for Windows and macOS.</p><div class="row"><span class="soon">Coming soon, free</span><a class="b" href="https://github.com/aritraa-b/tidewick">Code</a></div></div></div></section>
+
+<section id="tide" class="grain"><h2 class="rv" style="max-width:13ch">One street, two worlds</h2>
+ <div class="sea"><img loading="lazy" decoding="async" src="media/tide-low.jpg" alt="A sandy road through a drowned village at low water, with the keeper and a dog on foot"><img loading="lazy" decoding="async" src="media/tide-high.jpg" alt=""><img loading="lazy" decoding="async" src="media/tide-high.jpg" alt="The same village at high water in the evening, with the keeper's boat above the roofs"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path/></svg></div>
+ <div class="gauge"><p id="tw" aria-live="polite"></p><label><span><i style="font-style:normal">Low water</i><i style="font-style:normal">High water</i></span><input type="range" min="0" max="100" value="0" aria-label="Pull the sea in and out"></label></div>
+ <div class="made"><img loading="lazy" decoding="async" width="1120" height="840" src="media/keeper.webp" alt="The keeper in a yellow raincoat with a lantern, beside the same model as a wireframe"><div><h2 class="rv">My keeper</h2><p>I modelled the main character in Blender: 51 parts, from the rubber boots to the lantern.</p><p>I also directed how the game looks and feels. The code, the other models, the sound and the texts were made with AI tools, under my direction.</p></div></div>
+ <div class="notes"><div><h3>Trade with the tide</h3><p>Leave something on the seabed, and the sea changes it. A broken bottle comes back as a garden. There are 46 things it can make.</p></div><div><h3>A dog who knows the way</h3><p>Moti goes wherever you go, shows you the next step, and waits when you fall behind.</p></div><div><h3>No hurry at all</h3><p>No fights and nothing to lose. In the usual setting, the sea waits until you are back on land.</p></div></div>
+ <details class="cr"><summary>Credits for models and assets in these games</summary><div>
   <p><b>Relics of the Lost Island.</b> Hero adapted from <a href="https://sketchfab.com/3d-models/c2e816e211614443896cb9142fc7a58e">Free - Spiky-Haired Anime Swordsman (Rigged)</a> by NiloJoe / Nilo AI, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, recoloured and adapted. Environment, props, enemies and animation by Quaternius (CC0). Terrain scans by Poly Haven (CC0). <a href="https://github.com/aritraa-b/relics-of-the-lost-island-portfolio/blob/HEAD/CREDITS.md">Full list</a></p>
   <p><b>The Silent Frequency.</b> Characters and animations from Adobe Mixamo. Surfaces, plants and furniture by Poly Haven (CC0). Sketchfab models, CC BY 4.0: arms by bumstrum, pine trees by lolipop_1707, pickup truck by Scigh-on, generator by lifmon, radio equipment by EvanPetrov and olegolegperepelica, street light by ahmagh2e, fence by B4_Cobra, dumpster by thethieme, barrels by katykate, buildings by EmilioPa and MadeByYeshe, hanging lamps by Mad_Lobster_Workshop, ivy by dangry. Wrecked cars by kryik1023, <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>. <a href="https://github.com/aritraa-b/the-silent-frequency#credits">Full list</a></p>
+  <p><b>Tidewick.</b> Creative direction and keeper model by Aritra Bera. Code, texts, other models, textures, music and sounds made with AI tools. Idle, walking, jogging and swimming animations adapted from Quaternius (CC0). Lettering: Yatra One and Baloo 2 (OFL). <a href="https://github.com/aritraa-b/tidewick/blob/HEAD/CREDITS.md">Full list</a></p>
  </div></details></section>
 </main>
 
@@ -408,8 +437,8 @@ void main(){vec2 uv=gl_FragCoord.xy/R;float a=R.x/R.y,t=16./9.;
 function tx(u,src){const t=gl.createTexture();gl.activeTexture(33984+u);gl.bindTexture(3553,t);gl.pixelStorei(37440,true);for(const [k,v] of [[10240,9729],[10241,9729],[10242,33071],[10243,33071]])gl.texParameteri(3553,k,v);if(src)gl.texImage2D(3553,0,6407,6407,5121,src);return t}
 function plate(){const c=D.createElement('canvas'),x=c.getContext('2d'),a=innerWidth/innerHeight;c.height=1000;c.width=Math.min(3600,1000*a);const W=c.width;x.fillStyle='#000';x.fillRect(0,0,W,1000);x.fillStyle='#fff';
  const f=s=>{x.font=`800 ${s}px Archivo,"Helvetica Neue",Arial,sans-serif`;x.fontStretch='semi-condensed';x.letterSpacing=-s*.055+'px'};x.textBaseline='alphabetic';
- if(a>1){f(100);const s=100*W*.8/(x.measureText('TWO').width+x.measureText('GAMES').width);f(s);const y=1000*.4+s*.36;x.textAlign='left';x.fillText('TWO',W*.033,y);x.textAlign='right';x.fillText('GAMES',W*.958,y)}
- else{f(100);const s=100*W*.93/x.measureText('GAMES').width;f(s);x.textAlign='center';x.fillText('TWO',W*.49,1000*.15+s*.72);x.fillText('GAMES',W*.49,1000*.15+s*1.52)}
+ if(a>1){f(100);const s=100*W*.7/(x.measureText('THREE').width+x.measureText('GAMES').width);f(s);const y=1000*.4+s*.36;x.textAlign='left';x.fillText('THREE',W*.033,y);x.textAlign='right';x.fillText('GAMES',W*.958,y)}
+ else{f(100);const s=100*W*.93/x.measureText('GAMES').width;f(s);x.textAlign='center';x.fillText('THREE',W*.49,1000*.15+s*.72);x.fillText('GAMES',W*.49,1000*.15+s*1.52)}
  if(nt)gl.deleteTexture(nt);nt=tx(1,c)}
 try{
  const mk=(t,s)=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,35713))throw Error(gl.getShaderInfoLog(o));return o},p=gl.createProgram();
@@ -443,7 +472,7 @@ function frame(now){
   if(y>t-H&&y<t+h){W1.style.transform=`translate3d(${mx(-W*.3,wide?W*.02:0,ez(a))-k*W*.03}px,0,0)`;W2.style.transform=`translate3d(${mx(W*.3,0,ez(a))-k*W*.015}px,0,0)`;
    const s=mx(.82,1,ez(a))*mx(1,1.12,k);BI.style.transform=`translate3d(calc(-50% + ${px*-14}px),${(1-ez(a))*30}vh,0) scale(${s})`;
    LI.forEach((l,n)=>{const s=.12+n*.24,v=cl((k-s)/.13),o=wide||n==2?1:1-cl((k-s-.2)/.07);l.style.opacity=v*o;l.style.transform=`translate3d(${px*(10+n*8)}px,${(1-ez(v))*70}px,0) rotate(${[-3,2.5,-2][n]}deg)`})}}
- radio(now);type(now);requestAnimationFrame(frame)}
+ radio(now);tide(now);type(now);requestAnimationFrame(frame)}
 
 /* regions */
 const rail=$('.rail'),[pv,nx]=$$('.btns button'),step=d=>{const f=$$('figure',rail);rail.scrollBy({left:d*(f[1].offsetLeft-f[0].offsetLeft),behavior:calm?'auto':'smooth'})};pv.onclick=()=>step(-1);nx.onclick=()=>step(1);
@@ -458,6 +487,15 @@ rg.onkeydown=e=>{const d={ArrowRight:1,ArrowUp:1,ArrowLeft:-1,ArrowDown:-1}[e.ke
 function radio(now){if(!near&&cur>=0)return;val=mx(val,+rg.value,calm?1:.13);const i=cl(Math.round((val-100)/200),0,4),off=Math.abs(val-100-i*200)/100;nd.style.left=val/10+'%';lamp.classList.toggle('on',off<.12);
  if(i!=cur){cur=i;tv.src=clip(ST[i][1]);if(near&&!calm)tv.play().catch(()=>{});$('#cn').textContent=ST[i][0]=='Drowned'?'The Drowned':'The '+ST[i][0];$('#cd').textContent=ST[i][2]}
  const a=.05+.95*cl(off*1.7);if(near&&(!calm||off>.02)){const d=im.data;for(let p=0;p<d.length;p+=4){const v=Math.random()*(((p/768|0)+now/28|0)%40<3?255:190);d[p]=d[p+1]=d[p+2]=v;d[p+3]=255}nc.putImageData(im,0,0)}ns.style.opacity=a;tv.style.transform=`scale(1.04) translate3d(${off>.15?(Math.random()-.5)*14*off:0}px,0,0)`}
+
+/* Tidewick: the slider pulls the sea over the street. The sky turns to evening as the water rises */
+const SEA=$('.sea'),[,dusk,flood]=$$('img',SEA),foam=$('path',SEA),tg=$('.gauge input'),tw=$('#tw');let tv0=0,tnear=false,tsaid=-1,thint=0;
+const SAY=['Low water: the sea is gone, and the keeper walks through the village with Moti.','The sea is coming in. Time to go home, or to climb.','High water: the same street in the evening, with the boat above the roofs.'];
+new IntersectionObserver(e=>{tnear=e[0].isIntersecting;if(tnear&&!thint&&e[0].intersectionRatio>.45){thint=1;if(tg.value=='0')tg.value=calm?100:48}},{threshold:[0,.5]}).observe(SEA);
+function tide(now){if(!tnear&&tsaid>=0)return;tv0=mx(tv0,tg.value/100,calm?1:.07);const k=cl(tv0/.86),top=mx(104,34,k),h=[];
+ for(let i=0;i<=40;i++){const x=i*2.5,w=calm?0:(1-k*.7)*(Math.sin(x*.16+now/900)*.9+Math.sin(x*.37-now/640)*.45);h.push([x,top+w])}
+ flood.style.clipPath='polygon('+h.map(([a,b])=>a+'% '+b.toFixed(2)+'%').join(',')+',100% 100%,0 100%)';foam.setAttribute('d','M'+h.map(([a,b])=>a+' '+b.toFixed(2)).join('L'));foam.style.opacity=.75*(1-cl((tv0-.7)/.16));
+ dusk.style.opacity=cl((tv0-.45)/.5);const n=tv0<.15?0:tv0<.85?1:2;if(n!=tsaid){tsaid=n;tw.textContent=SAY[n]}}
 
 /* two editors, one file */
 const DOC=[['cm','// one file, two people\n'],['k','function '],['f','greet'],['','(name) {\n  '],['k','return '],['q','"Hello, "'],['',' + name;\n}\n\n'],['f','greet'],['','('],['q','"team"'],['',');']],TXT=DOC.map(d=>d[1]).join(''),wire=$('.wire');let sent=0,got=0,nk=1200,rest=0,q=[],nearC=false;
